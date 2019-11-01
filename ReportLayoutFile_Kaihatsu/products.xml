@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<products>
+  <item ID="svfjpd_for_javaprint" PN="SVF for Java Print">
+    <directory><![CDATA[C:\SVFJP\svfjpd]]></directory>
+  </item>
+  <item ID="svfjpd_forpdf" PN="SVF for PDF">
+    <directory><![CDATA[C:\SVFJP\svfjpd]]></directory>
+  </item>
+  <item ID="svfjpd_forxps" PN="SVF for XPS">
+    <directory><![CDATA[C:\SVFJP\svfjpd]]></directory>
+  </item>
+  <item ID="svfjpd_preview" PN="SVF for PREVIEW Java Edition">
+    <directory><![CDATA[C:\SVFJP\svfjpd]]></directory>
+  </item>
+</products>
