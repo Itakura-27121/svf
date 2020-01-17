@@ -85,7 +85,6 @@
       <Line name="Line6" x1="220" y1="1102" x2="3160" y2="1102" lineWidth="1" lineWidthDot="1" lineType="0" frmCompatible="true" graphicMode="false" arrowPos="0" arrowSide="0" arrowType="0" arrowAngle="30" arrowSize="80" curvePattern="0" curveTileType="0" curveTileLineWidth="4" curveTileLineDist="64" curveColor1="1" curveColor2="1" hvOnly="false" commonPage="true" layerNumber="11" locked="false" groupIndex="0" colorIndexes="0" />
     </Record>
   </SubForm>
-  <Bitmap name="Image1" strFileName="\\aspitwebold\d$\SVFReport\ReportLayoutFile\gar030.bmp" x1="0" y1="0" x2="3307" y2="4677" bmpKind="0" fixSize="0" frmCompatible="false" graphicMode="true" rotation="0" commonPage="true" layerNumber="1" forDraftImage="true" groupIndex="0" colorIndexes="0" />
   <GridSetting nGridStyle="1" dGridSpacing="5.0" dGridSpacingX="5.0" dGridSpacingY="5.0" gridUnit="1" gridUnitX="1" gridUnitY="1" gridSpacingMolecular="1" gridSpacingMolecularX="1" gridSpacingMolecularY="1" gridSpacingDenominator="1.0" gridSpacingDenominatorX="1.0" gridSpacingDenominatorY="1.0" gridSettingSeparateVH="false" adjustCharPitchToGrid="false" gridAdjustPos4CharX="0.0" gridAdjustPos4CharY="0.0" nGridLocationMode="0" gridIsDisplayed="false" dInputGridSpacing="10.0" dInputGridSpacingX="10.0" dInputGridSpacingY="10.0" />
 </FormData>
 
