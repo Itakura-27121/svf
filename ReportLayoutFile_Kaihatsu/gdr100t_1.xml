@@ -93,7 +93,7 @@
   <Field name="住所2" x="277" y="416" charCount="50" charCountDisp="50" fontNum="1" point="12" editStyle="2" colorGradient1="1" colorGradient2="1" layerNumber="52" colorIndexes="0" />
   <Field name="住所1" x="277" y="331" charCount="50" charCountDisp="50" fontNum="1" point="12" editStyle="2" colorGradient1="1" colorGradient2="1" layerNumber="52" colorIndexes="0" />
   <Field name="郵便番号" x="260" y="250" charCount="12" charCountDisp="12" fontNum="1" point="10" editStyle="2" strEditFormula="IF(郵便番号&lt;&gt;&quot;&quot;, &quot;〒&quot; + 郵便番号, &quot;&quot;)" colorGradient1="1" colorGradient2="1" layerNumber="52" colorIndexes="0" />
-  <Field name="登録番号" x="1872" y="1380" charCount="46" charCountDisp="46" fontNum="1" point="10" editStyle="2" colorGradient1="1" colorGradient2="1" layerNumber="52" colorIndexes="0" strCalcFormula="&quot;登録番号　　　　&quot;+登録番号" />
+  <Field name="登録番号" x="1872" y="1380" charCount="46" charCountDisp="46" fontNum="1" point="10" editStyle="2" colorGradient1="1" colorGradient2="1" layerNumber="52" colorIndexes="0" strCalcFormula="&quot;登録番号　　&quot;+登録番号" />
   <Bitmap name="Image2" strFileName="d:\SVFReport\images\seikyu2.gif" x1="176" y1="38" x2="3156" y2="1964" bmpKind="0" frmCompatible="false" graphicMode="true" layerNumber="51" colorIndexes="0" />
   <Field name="備考1" x="260" y="4230" charCount="100" charCountDisp="100" fontNum="1" point="10" editStyle="2" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
   <Field name="備考2" x="260" y="4285" charCount="100" charCountDisp="100" fontNum="1" point="10" editStyle="2" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
