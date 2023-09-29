@@ -101,13 +101,13 @@
   <Field name="得意先CD" x="2699" y="513" charCount="8" charCountDisp="8" fontNum="1" point="8" editStyle="1" strEditFormula="IF(得意先CD=&quot;0&quot;,&quot;&quot;,得意先CD)" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
   <Field name="スラッシュ" x="2888" y="513" charCount="1" charCountDisp="1" fontNum="1" point="8" editStyle="1" strEditFormula="IF(得意先CD=&quot;0&quot; AND 企業CD=&quot;0&quot;,&quot;&quot;,&quot;/&quot;)" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
   <Field name="表示名称3" x="248" y="832" charCount="10" charCountDisp="10" fontNum="1" point="6.434977578475336" editStyle="2" maskFlag="true" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
-  <Field name="登録番号" x="2207" y="1388" charCount="35" charCountDisp="35" fontNum="1" point="10" editStyle="2" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
+  <Field name="登録番号" x="2207" y="1438" charCount="35" charCountDisp="35" fontNum="1" point="10" editStyle="2" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
   <Text name="Text請求項目" x="375" y="2166.5" strText="請求項目/納品先企業様" fontNum="1" point="11.5" colorGradient1="1" colorGradient2="1" textColor="1" layerNumber="12" colorIndexes="0" />
   <Text name="Text請求対象期間" x="1393.5" y="2166.5" strText="請求対象期間" fontNum="1" point="11.5" colorGradient1="1" colorGradient2="1" textColor="1" layerNumber="12" colorIndexes="0" />
   <Text name="TextASPIT" x="2849" y="2132" strText="ASPIT" fontNum="1" point="11.5" colorGradient1="1" colorGradient2="1" textColor="1" layerNumber="12" colorIndexes="0" />
   <Text name="Text備考" x="225" y="4163" strText="備考" fontNum="1" point="11.5" colorGradient1="1" colorGradient2="1" textColor="1" layerNumber="12" colorIndexes="0" />
   <Text name="Text請求金額" x="2785" y="2202" strText="ご請求金額" fontNum="1" point="11.5" colorGradient1="1" colorGradient2="1" textColor="1" layerNumber="12" colorIndexes="0" />
-  <Text name="Text登録番号" x="1864" y="1388" strText="登録番号" pitch="4.666666666666667" fontNum="1" point="10.0625" colorGradient1="1" colorGradient2="1" textColor="1" layerNumber="12" colorIndexes="0" />
+  <Text name="Text登録番号" x="1864" y="1438" strText="登録番号" pitch="4.666666666666667" fontNum="1" point="10.0625" colorGradient1="1" colorGradient2="1" textColor="1" layerNumber="12" colorIndexes="0" />
   <Line name="LineH1" x1="136" y1="2115" x2="3173" y2="2115" lineWidth="6" lineWidthDot="6" curveColor1="1" curveColor2="1" hvOnly="true" layerNumber="11" colorIndexes="0" />
   <Line name="LineH2" x1="136" y1="2282" x2="3173" y2="2282" lineWidth="6" lineWidthDot="6" curveColor1="1" curveColor2="1" hvOnly="true" layerNumber="11" colorIndexes="0" />
   <Line name="LineF1" x1="137" y1="4113" x2="3169.5" y2="4113" lineWidth="6" lineWidthDot="6" curveColor1="1" curveColor2="1" hvOnly="true" layerNumber="11" colorIndexes="0" />
