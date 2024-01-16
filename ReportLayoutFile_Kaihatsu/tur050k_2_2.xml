@@ -152,17 +152,22 @@
           <Formula statement="IF(合計表示有無=0,VISIBLE(0),MOVE(0,0))" />
         </AttrFormula>
       </Field>
-      <Field name="ヘッダ_発注元企業名称" x="295" y="519" charCount="55" charCountDisp="55" fontNum="1" point="10.6" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
+      <Field name="ヘッダ_発注元企業名称" x="295" y="520" charCount="55" charCountDisp="55" fontNum="1" point="10.6" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
         <AttrFormula>
           <Formula statement="IF(合計表示有無=0,VISIBLE(0),MOVE(0,0))" />
         </AttrFormula>
       </Field>
-      <Field name="ヘッダ_発注元店舗名称" x="295" y="595" charCount="55" charCountDisp="55" fontNum="1" point="10.6" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
+      <Field name="ヘッダ_発注元店舗名称" x="295" y="590" charCount="55" charCountDisp="55" fontNum="1" point="10.6" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
         <AttrFormula>
           <Formula statement="IF(合計表示有無=0,VISIBLE(0),MOVE(0,0))" />
         </AttrFormula>
       </Field>
-      <Field name="ヘッダ_発注元部門名称" x="295" y="676" charCount="55" charCountDisp="55" fontNum="1" point="10.6" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
+      <Field name="ヘッダ_発注元部門名称" x="295" y="660" charCount="55" charCountDisp="55" fontNum="1" point="10.6" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
+        <AttrFormula>
+          <Formula statement="IF(合計表示有無=0,VISIBLE(0),MOVE(0,0))" />
+        </AttrFormula>
+      </Field>
+      <Field name="ヘッダ_受注仕入先名称" x="295" y="730" charCount="730" charCountDisp="55" fontNum="1" point="10.6" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
         <AttrFormula>
           <Formula statement="IF(合計表示有無=0,VISIBLE(0),MOVE(0,0))" />
         </AttrFormula>
