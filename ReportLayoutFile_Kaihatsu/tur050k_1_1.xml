@@ -183,6 +183,11 @@
           <Formula statement="IF(合計表示有無=0,VISIBLE(0),MOVE(0,0))" />
         </AttrFormula>
       </Field>
+      <Field name="ヘッダ_受注仕入先名称" x="288" y="775" charCount="60" charCountDisp="60" fontNum="1" point="10" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
+        <AttrFormula>
+          <Formula statement="IF(合計表示有無=0,VISIBLE(0),MOVE(0,0))" />
+        </AttrFormula>
+      </Field>
       <Field name="ヘッダ_自社名称" x="1450" y="695" charCount="60" charCountDisp="60" fontNum="1" point="10" editStyle="1" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
       <Field name="前回繰越金額" x="382" y="1062" charCount="13" charCountDisp="13" fontNum="1" point="9" editStyle="1" strEditFormula="FORMAT2(前回繰越金額,&quot;Z,ZZZ,ZZZ,ZZ9&quot;)" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
         <AttrFormula>
