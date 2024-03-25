@@ -128,7 +128,7 @@
           <Formula statement="IF(合計表示有無=0,VISIBLE(0),MOVE(0,0))" />
         </AttrFormula>
       </Text>
-      <Field name="改ページkey" strComment="◆非表示項目◆(pageFeed=true)" x="270" y="270" charCount="18" charCountDisp="18" fontNum="1" point="1" editStyle="3" maskFlag="true" keyNum="1" pageFeed="true" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
+      <Field name="改ページkey" strComment="◆非表示項目◆(pageFeed=true)" x="270" y="270" charCount="27" charCountDisp="18" fontNum="1" point="1" editStyle="3" maskFlag="true" keyNum="1" pageFeed="true" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
       <Field name="合計表示有無" strComment="◆非表示項目◆" x="275" y="270" charCount="8" charCountDisp="8" fontNum="1" point="10" type="1" editStyle="3" strEditFormula="&quot;&quot;" maskFlag="true" colorGradient1="1" colorGradient2="1" layerNumber="31" colorIndexes="0" />
       <Field name="ヘッダ_発注元郵便番号" x="295" y="320" charCount="10" charCountDisp="10" fontNum="1" point="9" editStyle="2" colorGradient1="1" colorGradient2="1" commonPage="false" layerNumber="31" colorIndexes="0" pageFlags="true">
         <AttrFormula>
