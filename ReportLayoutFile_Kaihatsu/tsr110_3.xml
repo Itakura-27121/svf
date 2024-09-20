@@ -898,7 +898,7 @@
           <Formula statement="IF(合計月01計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月01計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月01&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月02計本部金額" strComment="" strLinkFieldName="" x="1339" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月02計本部金額),0)" strEditFormula="IF(OR(月02=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月02計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -906,7 +906,7 @@
           <Formula statement="IF(合計月01計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月01計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月02&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月03計本部金額" strComment="" strLinkFieldName="" x="1565" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月03計本部金額),0)" strEditFormula="IF(OR(月03=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月03計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -914,7 +914,7 @@
           <Formula statement="IF(合計月03計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月03計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月03&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月04計本部金額" strComment="" strLinkFieldName="" x="1794" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月04計本部金額),0)" strEditFormula="IF(OR(月04=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月04計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -922,7 +922,7 @@
           <Formula statement="IF(合計月04計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月04計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月04&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月05計本部金額" strComment="" strLinkFieldName="" x="2021" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月05計本部金額),0)" strEditFormula="IF(OR(月05=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月05計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -930,7 +930,7 @@
           <Formula statement="IF(合計月05計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月05計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月05&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月06計本部金額" strComment="" strLinkFieldName="" x="2251" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月06計本部金額),0)" strEditFormula="IF(OR(月06=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月06計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -938,7 +938,7 @@
           <Formula statement="IF(合計月06計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月06計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月06&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月07計本部金額" strComment="" strLinkFieldName="" x="2481" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月07計本部金額),0)" strEditFormula="IF(OR(月07=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月07計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -946,7 +946,7 @@
           <Formula statement="IF(合計月07計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月07計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月07&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月08計本部金額" strComment="" strLinkFieldName="" x="2709" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月08計本部金額),0)" strEditFormula="IF(OR(月08=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月08計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -954,7 +954,7 @@
           <Formula statement="IF(合計月08計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月08計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月08&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月09計本部金額" strComment="" strLinkFieldName="" x="2939" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月09計本部金額),0)" strEditFormula="IF(OR(月09=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月09計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -962,7 +962,7 @@
           <Formula statement="IF(合計月09計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月09計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月09&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月10計本部金額" strComment="" strLinkFieldName="" x="3168" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月10計本部金額),0)" strEditFormula="IF(OR(月10=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月10計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -970,7 +970,7 @@
           <Formula statement="IF(合計月10計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月10計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月10&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月11計本部金額" strComment="" strLinkFieldName="" x="3395" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月11計本部金額),0)" strEditFormula="IF(OR(月11=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月11計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -978,7 +978,7 @@
           <Formula statement="IF(合計月11計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月11計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月11&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月12計本部金額" strComment="" strLinkFieldName="" x="3625" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月12計本部金額),0)" strEditFormula="IF(OR(月12=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月12計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -986,7 +986,7 @@
           <Formula statement="IF(合計月12計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月12計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月12&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="合計月13計本部金額" strComment="" strLinkFieldName="" x="3853" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7.977964506119033" type="1" editStyle="1" strCalcFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,SUM(月13計本部金額),0)" strEditFormula="IF(OR(月13=&quot;0&quot;,実績種別_金額=0),&quot;&quot;,FORMAT(合計月13計本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -994,14 +994,14 @@
           <Formula statement="IF(合計月13計本部金額&gt;=10000000,FONT_SIZE(7))" />
           <Formula statement="IF(合計月13計本部金額&gt;=10000000,MOVE(30,0))" />
           <Formula statement="IF(月13&lt;&gt;&quot;0&quot; AND 実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="総計_本部金額" strComment="" strLinkFieldName="" x="4086" y="1380" charCount="11" charCountDisp="11" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="8" type="1" editStyle="1" strCalcFormula="合計月01計本部金額 + 合計月02計本部金額 + 合計月03計本部金額 + 合計月04計本部金額 + 合計月05計本部金額 + 合計月06計本部金額 + 合計月07計本部金額 + 合計月08計本部金額 + 合計月09計本部金額 + 合計月10計本部金額 + 合計月11計本部金額 + 合計月12計本部金額 + 合計月13計本部金額" strEditFormula="IF(実績種別_金額=0, &quot;&quot;, FORMAT(総計_本部金額,&quot;ZZZ,ZZZ,ZZ9&quot;))" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
         <AttrFormula>
           <Formula statement="IF(総計_本部金額&gt;=10000000,(FONT_SIZE(7),POS(4116,YVAL())),MOVE(0,0))" />
           <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1,VISIBLE(1),VISIBLE(0))" />
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
       <Field name="総計_店舗構成比" strComment="" strLinkFieldName="" x="4345" y="1383" charCount="7" charCountDisp="7" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7" type="1" editStyle="1" strCalcFormula="SUM(店舗構成比)" strEditFormula="IF(実績種別_金額=1 AND 表示単価_店舗単価=1,REPLACE(FORMAT(総計_店舗構成比,&quot;ZZ9.ZZ&quot;),&quot; &quot;,&quot;&quot;) + &quot;%&quot;,&quot;&quot;)" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
@@ -1122,7 +1122,7 @@
       </Field>
       <Field name="総計_本部構成比" strComment="" strLinkFieldName="" x="4345" y="1383" charCount="7" charCountDisp="7" bufferLen="0" charType="0" pitch="0" fixPitch="false" fontNum="1" hanFontNum="0" point="7" type="1" editStyle="1" strCalcFormula="SUM(本部構成比)" strEditFormula="IF(実績種別_金額=1 AND 表示単価_本部単価=1,REPLACE(FORMAT(総計_本部構成比,&quot;ZZ9.ZZ&quot;),&quot; &quot;,&quot;&quot;) + &quot;%&quot;,&quot;&quot;)" vertRatio="1" vertRatioN="1" horzRatio="1" horzRatioN="1" direction="0" rotation="0" maskFlag="false" lockFlag="false" keyNum="0" isDescending="false" pageFeed="false" strHeaderRecName="" strTotalRecName="" onlyFirstPage="false" onlyLastPage="false" printLastOfGroup="false" groupSuppress="false" groupSuppressFree="false" centeringOnDuplicated="false" suppressLineOnDuplicated="false" clearAccumulateCount="false" clearPageCount="false" frmCompatible="true" graphicMode="false" bold="false" italic="false" outline="false" outlineWidth="1" strImage="" whiteChar="false" shadow="false" useGradientPaint="false" colorGradient1="1" colorGradient2="1" gradientKind="0" annotationLevel="0" commonPage="false" layerNumber="31" locked="false" groupIndex="0" pageFlags="true" colorIndexes="0">
         <AttrFormula>
-          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-50),MOVE(0,0))" />
+          <Formula statement="IF(実績種別_金額=1 AND 表示単価_本部単価=1 AND 表示単価_店舗単価=1,MOVE(0,-30),MOVE(0,0))" />
         </AttrFormula>
       </Field>
     </Record>
