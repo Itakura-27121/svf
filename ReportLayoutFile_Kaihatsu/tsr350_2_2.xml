@@ -221,11 +221,6 @@
           <Formula statement="IF(表示ﾌﾗｸﾞ=1,MOVE(0,0),VISIBLE(0))" />
         </AttrFormula>
       </Line>
-      <Line name="LinM_V6" x1="3280" y1="724" x2="3280" y2="797" lineWidth="6" lineWidthDot="2" lineType="1" frmCompatible="true" graphicMode="false" arrowPos="0" arrowSide="0" arrowType="0" arrowAngle="30" arrowSize="80" curvePattern="0" curveTileType="0" curveTileLineWidth="4" curveTileLineDist="64" curveColor1="1" curveColor2="1" hvOnly="true" commonPage="false" layerNumber="21" locked="false" groupIndex="0" pageFlags="true" colorIndexes="5">
-        <AttrFormula>
-          <Formula statement="IF(表示ﾌﾗｸﾞ=1,MOVE(0,0),VISIBLE(0))" />
-        </AttrFormula>
-      </Line>
       <Line name="LinM_V7" x1="3350" y1="721" x2="3350" y2="794" lineWidth="6" lineWidthDot="2" lineType="1" frmCompatible="true" graphicMode="false" arrowPos="0" arrowSide="0" arrowType="0" arrowAngle="30" arrowSize="80" curvePattern="0" curveTileType="0" curveTileLineWidth="4" curveTileLineDist="64" curveColor1="1" curveColor2="1" hvOnly="true" commonPage="false" layerNumber="21" locked="false" groupIndex="0" pageFlags="true" colorIndexes="5">
         <AttrFormula>
           <Formula statement="IF(表示ﾌﾗｸﾞ=1,MOVE(0,0),VISIBLE(0))" />
